@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋, I'm a Frontend Developer</h1>
 
-<!--
-**Muhammadiso009/Muhammadiso009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  🇺🇿 From Uzbekistan <br>
+  Passionate about building modern web applications
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+* 🔭 I’m currently working on **React projects**
+* 🌱 I’m currently learning **TypeScript**
+* 📫 Reach me on Telegram: **@Bunyodbekvc_1**
+
+---
+
+### 🛠️ Tech Stack
+
+* 💻 HTML, CSS, JavaScript
+* ⚛️ React
+* 🎨 Tailwind CSS
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Muhammadiso009\&show_icons=true\&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Muhammadiso009\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadiso009\&layout=compact\&theme=tokyonight)
